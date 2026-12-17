@@ -1,0 +1,29 @@
+# Maven
+target/
+
+# Java
+*.class
+hs_err_pid*
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# NetBeans
+/nbproject/private/
+/build/
+/dist/
+/nbbuild/
+
+# Environment and logs
+.env
+*.log
+/docs
+
+# OS
+.DS_Store
+Thumbs.db
